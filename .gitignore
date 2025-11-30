@@ -1,0 +1,36 @@
+﻿# Sensitive files - NEVER commit these
+.env
+*.secret
+*.key
+*.json
+*_actual.*
+*_deployed.*
+
+# Node keys
+priv_validator_key.json
+node_key.json
+priv_validator_state.json
+
+# Generated configs
+/output/
+/deployed/
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large files
+*.tar.lz4
+*.tar.gz
+*.zip
+snapshots/
+
+# Databases
+*.db
